@@ -3,6 +3,15 @@
 Este projeto representa um sistema inteligente desenvolvido em Python para auxiliar no funcionamento da colônia Aurora Siger em Marte.
 O sistema organiza dados da colônia, analisa o consumo de energia, toma decisões automáticas e realiza previsões simples de geração energética utilizando regressão linear.
 
+# Funcionalidades
+
+- Organização de dados utilizando listas e dicionários;
+- Estrutura hierárquica dos sistemas da colônia;
+- Análise de geração e consumo de energia;
+- Regras automáticas de decisão;
+- Priorização de sistemas essenciais;
+- Previsão de energia eólica baseada na velocidade do vento.
+
 # Funcionamento do Sistema
 O sistema recebe informações sobre:
 
